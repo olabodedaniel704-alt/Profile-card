@@ -1,0 +1,88 @@
+.card {
+    width: 800px;
+    margin: auto;
+    padding:20px;
+    background: rgba(225,225,225,0.1);
+    border-radius: 20px;
+}
+
+
+body{
+    background-color: rgb(1, 1, 43);
+    color: white;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+ul{
+    width: fit-content;
+    margin: auto;
+    text-align: left;
+}
+.image-img{
+    margin: 10px;
+}
+.Role{
+    font-style: oblique;
+    font-size: 20px ;
+    border: 2px solid white;
+    border-radius: 20px;
+    background-color: white;
+    color:rgb(1, 1, 43)
+    
+    
+}
+.role-heading{
+    color: rgb(1, 1, 43);
+    text-shadow: 2px 2px 5px;
+    text-decoration: dotted;
+    font-weight: bolder;
+}
+
+.bio{
+    font-style: oblique;
+}
+.SKILLS{
+    font-style: oblique;
+    font-size: 20px ;
+    border: 2px solid white;
+    border-radius: 20px;
+    background-color: white;
+    color:rgb(1, 1, 43)
+    
+}
+.Skills-heading{
+    color: rgb(1, 1, 43);
+    text-shadow: 2px 2px 5px;
+    text-decoration: dotted;
+    font-weight: bolder;
+}
+.Location{
+    font-style: oblique;
+    font-size: 20px ;
+    border: 2px solid white;
+    border-radius: 20px;
+    background-color: white;
+    color:rgb(1, 1, 43)
+}
+.location-heading{
+    color: rgb(1, 1, 43);
+    text-shadow: 2px 2px 5px;
+    text-decoration: dotted;
+    font-weight: bolder;
+}
+.Links a {
+    margin: 5px;
+    text-decoration: none;
+    color:aqua
+}
+button{
+    color: gold;
+    background-color: rgb(1, 1, 43);
+    
+}
+h1{
+    text-shadow: 2px 2px 5px gold;
+}
+h3{
+    color: gold;
+}
